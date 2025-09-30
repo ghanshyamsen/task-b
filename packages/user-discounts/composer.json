@@ -1,0 +1,26 @@
+{
+    "name": "taskb/user-discounts",
+    "description": "User-level discount management for Laravel applications.",
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+    "autoload": {
+        "psr-4": {
+            "Taskb\\UserDiscounts\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Taskb\\UserDiscounts\\DiscountServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^12.0",
+        "illuminate/database": "^12.0",
+        "illuminate/events": "^12.0",
+        "illuminate/contracts": "^12.0"
+    }
+}
